@@ -187,6 +187,7 @@ jobs:
     with:
       version: ${{ needs.release.outputs.version }}
       zip-artifact: release-zips
+      steam-runner: rimworld
       discord-mod-name: RimLogging
       discord-workshop-id: '3733484696'
       discord-embed-color: 3498DB
